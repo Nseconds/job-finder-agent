@@ -33,3 +33,6 @@ React 18 · TypeScript · Vite · Tailwind · pdf.js · Vercel serverless functi
 api/        serverless functions: jobs.ts, profile.ts, pitch.ts, _skills.ts (skill dictionary), _llm.ts (LLM chain)
 src/jobs/   React app: JobFinder.tsx (UI), resume.ts (PDF text extraction)
 ```
+
+## License
+MIT. See [LICENSE](LICENSE).
